@@ -7,7 +7,7 @@ import type { IOtelTrace } from '../../types/otel';
 import { specToWireOTLP } from './spec-to-wire-otlp';
 import type { ITraceSpec } from './trace-contract-spec';
 
-export { spanIDForWire, spanKindWire, specToWireOTLP } from './spec-to-wire-otlp';
+export { spanIDForWire, spanKindWire, specToWireOTLP, statusCodeWire } from './spec-to-wire-otlp';
 
 /** Throws when the data fails validation or holds no spans, so that a test needs no null check. */
 export function wireOTLPToTrace(wire: unknown): IOtelTrace {
